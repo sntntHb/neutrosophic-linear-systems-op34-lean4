@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Constructive Resolution of Linear Systems over n-Cyclic Refined Neutrosophic Rings (Lean 4)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/neutrosophic-linear-systems-op34-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25542979"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25542979"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25542978"
+    description: "Zenodo concept DOI (all versions)"

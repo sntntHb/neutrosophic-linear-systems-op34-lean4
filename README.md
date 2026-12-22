@@ -1,6 +1,6 @@
 # FORM-20223: Complete Constructive Resolution of Open Problem 34
 
-[![unsolved-science PR #5025](https://img.shields.io/badge/unsolved--science-PR%20%235025-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5025)
+[![unsolved-science PR #5025](https://img.shields.io/badge/unsolved--science-PR%20%235025-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5025) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542979.svg)](https://doi.org/10.5281/zenodo.25542979)
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -28,3 +28,9 @@ python verify_all.py
 ```
 
 Expected output ends with `ALL CHECKS PASSED`.
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542979](https://doi.org/10.5281/zenodo.25542979)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542978](https://doi.org/10.5281/zenodo.25542978)
+- **Zenodo Record:** https://zenodo.org/record/25542979

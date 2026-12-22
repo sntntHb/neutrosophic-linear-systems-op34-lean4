@@ -1,0 +1,28 @@
+{
+  "title": "Constructive Resolution of Linear Systems over n-Cyclic Refined Neutrosophic Rings (Lean 4)",
+  "description": "<p>This work resolves Open Problem 34 of A. Alrida Basheer, Katy D. Ahmad, and Rozina Ali, <em>On Some Open Problems About n-Cyclic Refined Neutrosophic Rings And Number Theory</em>, <em>Journal of Neutrosophic and Fuzzy Systems</em> 3(2), pp. 37–42 (2022), DOI <code>10.54216/jnfs.030204</code> (<code>FORM-20223</code>). The problem asks for a general algorithm to solve systems of linear algebraic equations over the <em>n</em>-cyclic refined neutrosophic ring Kₙ(I), whereas prior work treated only isolated low-order real matrix inversions.</p><p>Over any field K of arbitrary characteristic (including modular cases char(K) ∣ n) and any n ≥ 1, we construct a universal ring isomorphism Φ : Kₙ(I) → K × K[Cₙ] (<code>CRNR.phiFwd_mul</code>) and prove an exact matrix splitting (<code>crnr_system_iff_decoupled</code>) decoupling any m × p system AX = B over Kₙ(I) into an m × p scalar system and an mn × pn block-circulant system over K without requiring roots of unity or invertibility of n. Combining this with a structurally recursive Gauss–Jordan RREF solver (<code>runRREF</code>) tracking row operations yields a constructive Farkas inconsistency dichotomy, full affine solution-space parameterization, an exact uniqueness criterion, spectral DFT decoupling, and concrete modular and semisimple instances.</p><p>Verified in <code>CRNRLinearSystems.lean</code> (2,743 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) formalization with zero custom axioms, accompanied by <code>verify_all.py</code> (720 randomized exact-arithmetic tests over ℚ, 𝔽₂, 𝔽₃, 𝔽₅, 40 DFT tests, hygiene and axiom audits). GitHub: https://github.com/sntntHb/neutrosophic-linear-systems-op34-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "neutrosophic rings",
+    "linear systems",
+    "block-circulant matrices",
+    "Gauss-Jordan elimination",
+    "Farkas lemma",
+    "cyclic group algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.54216/jnfs.030204",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
